@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo 方案对比 - 九州标讯</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      background: #f8fafc; color: #0f172a; padding: 40px 20px;
+    }
+    h1 { text-align: center; font-size: 28px; margin-bottom: 8px; }
+    .subtitle { text-align: center; color: #64748b; font-size: 15px; margin-bottom: 48px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; max-width: 960px; margin: 0 auto; }
+    .card {
+      background: #fff; border-radius: 16px; border: 1px solid #e2e8f0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06); overflow: hidden; transition: box-shadow 0.2s;
+    }
+    .card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    .card-header {
+      padding: 16px 24px; border-bottom: 1px solid #e2e8f0;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .card-header h2 { font-size: 18px; font-weight: 700; }
+    .badge {
+      font-size: 11px; padding: 3px 10px; border-radius: 6px;
+      background: #eff6ff; color: #3b82f6; font-weight: 600;
+    }
+    .badge.recommended { background: #3b82f6; color: #fff; }
+    .card-body { padding: 32px 24px; display: flex; flex-direction: column; align-items: center; gap: 24px; min-height: 220px; }
+    .desc { color: #64748b; font-size: 13px; line-height: 1.6; text-align: center; }
+    .tags { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+    .tag { font-size: 11px; padding: 2px 8px; border-radius: 4px; background: #f1f5f9; color: #475569; }
+    .variants { display: flex; gap: 32px; align-items: center; justify-content: center; width: 100%; }
+    .variant-label { font-size: 11px; color: #94a3b8; text-align: center; margin-top: 6px; }
+    .variant-box { display: flex; flex-direction: column; align-items: center; }
+
+    /* ========== 方案A: 极简文字标 ========== */
+    .logo-a { display: flex; align-items: center; gap: 10px; }
+    .logo-a .icon-block {
+      width: 32px; height: 32px; background: #3b82f6; border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .logo-a .icon-block span { color: #fff; font-size: 16px; font-weight: 700; }
+    .logo-a .text { font-size: 22px; font-weight: 700; color: #0f172a; letter-spacing: 1px; }
+
+    /* ========== 方案B: 印章风格 ========== */
+    .logo-b {
+      width: 100px; height: 100px; border: 3px solid #1e3a5f; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #1e3a5f 0%, #2d5a8e 100%);
+      position: relative;
+    }
+    .logo-b span {
+      color: #d4a843; font-size: 32px; font-weight: 900; letter-spacing: 4px;
+    }
+    .logo-b::after {
+      content: ''; position: absolute; inset: 4px; border: 1px solid rgba(212,168,67,0.3);
+      border-radius: 8px;
+    }
+    .logo-b-sub {
+      margin-top: 8px; font-size: 13px; color: #1e3a5f; letter-spacing: 6px; font-weight: 600;
+    }
+
+    /* ========== 方案C: 几何Z标 (推荐) ========== */
+    .logo-c { display: flex; align-items: center; gap: 14px; }
+    .logo-c svg { width: 48px; height: 48px; }
+    .logo-c .text { font-size: 22px; font-weight: 700; color: #0f172a; letter-spacing: 2px; }
+
+    /* ========== 方案D: 握手图形 ========== */
+    .logo-d { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+    .logo-d svg { width: 64px; height: 48px; }
+    .logo-d .text { font-size: 20px; font-weight: 700; color: #0f172a; letter-spacing: 2px; }
+
+    /* Dark background preview */
+    .dark-preview {
+      background: #0f172a; border-radius: 12px; padding: 24px 32px;
+      display: flex; align-items: center; justify-content: center; width: 100%;
+    }
+    .light-preview {
+      background: #f8fafc; border-radius: 12px; padding: 24px 32px; border: 1px solid #e2e8f0;
+      display: flex; align-items: center; justify-content: center; width: 100%;
+    }
+
+    @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <h1>Logo 方案对比</h1>
+  <p class="subtitle">选择一个最适合"九州标讯"品牌形象的方案</p>
+
+  <div class="grid">
+
+    <!-- 方案A -->
+    <div class="card">
+      <div class="card-header">
+        <h2>方案 A</h2>
+        <span class="badge">极简文字</span>
+      </div>
+      <div class="card-body">
+        <div class="light-preview">
+          <div class="logo-a">
+            <div class="icon-block"><span>Z</span></div>
+            <span class="text">九州标讯</span>
+          </div>
+        </div>
+        <div class="desc">纯文字 + 小型几何图标，干净利落，专业可信。适合政务/商务场景。</div>
+        <div class="tags">
+          <span class="tag">极简</span>
+          <span class="tag">专业</span>
+          <span class="tag">高辨识度</span>
+          <span class="tag">适配性强</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 方案B -->
+    <div class="card">
+      <div class="card-header">
+        <h2>方案 B</h2>
+        <span class="badge">印章风格</span>
+      </div>
+      <div class="card-body">
+        <div class="light-preview">
+          <div style="display:flex;flex-direction:column;align-items:center;">
+            <div class="logo-b"><span>招标</span></div>
+            <div class="logo-b-sub">九州标讯</div>
+          </div>
+        </div>
+        <div class="desc">传统印章形式，深蓝+金色，传达权威感和中国商务气质。</div>
+        <div class="tags">
+          <span class="tag">权威</span>
+          <span class="tag">传统</span>
+          <span class="tag">金色点缀</span>
+          <span class="tag">政务风</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 方案C -->
+    <div class="card">
+      <div class="card-header">
+        <h2>方案 C</h2>
+        <span class="badge recommended">推荐</span>
+      </div>
+      <div class="card-body">
+        <div class="light-preview">
+          <div class="logo-c">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Geometric Z: two parallelograms forming Z shape -->
+              <rect x="4" y="6" width="28" height="8" rx="2" fill="#3b82f6" transform="skewX(-12)"/>
+              <rect x="14" y="18" width="20" height="6" rx="2" fill="#94a3b8" transform="skewX(-12)"/>
+              <rect x="16" y="28" width="28" height="8" rx="2" fill="#0f172a" transform="skewX(-12)"/>
+            </svg>
+            <span class="text">九州标讯</span>
+          </div>
+        </div>
+        <div class="variants">
+          <div class="variant-box">
+            <div class="dark-preview" style="padding:16px 24px;">
+              <div class="logo-c">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="4" y="6" width="28" height="8" rx="2" fill="#60a5fa" transform="skewX(-12)"/>
+                  <rect x="14" y="18" width="20" height="6" rx="2" fill="#94a3b8" transform="skewX(-12)"/>
+                  <rect x="16" y="28" width="28" height="8" rx="2" fill="#e2e8f0" transform="skewX(-12)"/>
+                </svg>
+                <span class="text" style="color:#fff;">九州标讯</span>
+              </div>
+            </div>
+            <span class="variant-label">深色背景</span>
+          </div>
+        </div>
+        <div class="desc">几何抽象Z形标志，三个平行四边形层叠，象征"连接、对接、稳固"。现代科技感，品牌延展性强。</div>
+        <div class="tags">
+          <span class="tag">现代</span>
+          <span class="tag">几何</span>
+          <span class="tag">科技感</span>
+          <span class="tag">品牌延展</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 方案D -->
+    <div class="card">
+      <div class="card-header">
+        <h2>方案 D</h2>
+        <span class="badge">握手图形</span>
+      </div>
+      <div class="card-body">
+        <div class="light-preview">
+          <div class="logo-d">
+            <svg viewBox="0 0 80 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Abstract handshake: two geometric hands meeting -->
+              <path d="M8 28 L24 16 L36 22 L40 18 L44 22 L56 16 L72 28" stroke="#3b82f6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M24 16 L28 8 L36 12 L36 22" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="rgba(59,130,246,0.1)"/>
+              <path d="M56 16 L52 8 L44 12 L44 22" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="rgba(59,130,246,0.1)"/>
+              <circle cx="40" cy="32" r="3" fill="#0f172a"/>
+              <path d="M20 36 L32 30 L40 34 L48 30 L60 36" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+            <span class="text">九州标讯</span>
+          </div>
+        </div>
+        <div class="desc">两个抽象几何手形交握，象征合作与对接。单色线条风格，清晰可辨。</div>
+        <div class="tags">
+          <span class="tag">合作</span>
+          <span class="tag">亲切</span>
+          <span class="tag">线条风</span>
+          <span class="tag">温暖</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <p style="text-align:center;color:#94a3b8;font-size:12px;margin-top:48px;">请在浏览器中打开此文件对比选择，选定后告知方案编号即可</p>
+</body>
+</html>
